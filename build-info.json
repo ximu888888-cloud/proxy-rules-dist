@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-13T11:43:56Z",
-  "content_hash": "607a07cb414e3cd7a6f1d00b9c784c5b3e1c99228dc7fd5854d6d4e230ed7889",
+  "generated_at": "2026-12-13T23:16:30Z",
+  "content_hash": "30adb2b9ae0707f219258d98835ca428a87df45ca068a5381582d32e80555fa3",
   "url_base": "https://cdn.jsdelivr.net/gh/ximu888888-cloud/proxy-rules-dist@main",
   "sets": {
     "custom-priority-proxy": {
@@ -148,10 +148,10 @@
     },
     "direct": {
       "policy": "DIRECT",
-      "count": 108490,
-      "upstream_accepted": 108645,
+      "count": 108452,
+      "upstream_accepted": 108607,
       "by_type": {
-        "DOMAIN-SUFFIX": 108083,
+        "DOMAIN-SUFFIX": 108045,
         "DOMAIN": 407
       },
       "custom": {
@@ -162,8 +162,8 @@
       "sources": [
         {
           "url": "https://raw.githubusercontent.com/Loyalsoldier/surge-rules/release/direct.txt",
-          "sha256": "c2f1aba43d2b1d5b8adf440e96136052cff6293b4deb30e33a35b5bd7b3c8c73",
-          "accepted": 108645,
+          "sha256": "9b462732b9a5be29f2b7560a3fe7ba77a410211c057476cc82317d6c39402a44",
+          "accepted": 108607,
           "dropped": {}
         }
       ],
