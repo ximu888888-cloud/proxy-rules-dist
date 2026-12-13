@@ -626,7 +626,6 @@
 +.aalah.me
 +.aamacau.com
 +.aapl.tw
-+.aaplimg.com
 +.aave.com
 +.aavs.xyz
 +.abank.com.mm
@@ -726,13 +725,11 @@
 +.achievementanalytics.com
 +.acjj.net
 +.aclweb.org
-+.acm.org
 +.acmvalidations.com
 +.acmvalidationsaws.com
 +.acousticbrainz.org
 +.acpica.com
 +.acrobat.com
-+.acs.org
 +.actalis.com
 +.actalis.it
 +.actifio.com
@@ -1629,7 +1626,6 @@
 +.amcn.com
 +.amcnetworks.com
 +.amcplus.com
-+.amd.com
 +.amd.com.cn
 +.amdfanstore.com
 +.amdgaming.com
@@ -1665,7 +1661,6 @@
 +.ampproject.com
 +.ampproject.net
 +.ampproject.org
-+.ams.org
 +.ams02.space
 +.amsterdamhotescort.com
 +.amsterdamluxescort.com
@@ -1770,7 +1765,6 @@
 +.annas-archive.gl
 +.annas-archive.pk
 +.annualpelvicexam.com
-+.annualreviews.org
 +.anobii.com
 +.anon-v.com
 +.anon-v.lol
@@ -1893,7 +1887,6 @@
 +.appl4e.com
 +.appla.com
 +.apple
-+.apple-cloudkit.com
 +.apple-darwin.com
 +.apple-darwin.net
 +.apple-darwin.org
@@ -1925,7 +1918,6 @@
 +.apple.ch
 +.apple.cl
 +.apple.cm
-+.apple.co
 +.apple.co.cr
 +.apple.co.hu
 +.apple.co.jp
@@ -1934,7 +1926,6 @@
 +.apple.co.nz
 +.apple.co.th
 +.apple.co.uk
-+.apple.com
 +.apple.com.af
 +.apple.com.au
 +.apple.com.bo
@@ -1987,7 +1978,6 @@
 +.apple.my
 +.apple.net
 +.apple.net.gr
-+.apple.news
 +.apple.nl
 +.apple.no
 +.apple.pk
@@ -2223,7 +2213,6 @@
 +.appye.com
 +.appyq.com
 +.apress.com
-+.aps.org
 +.aptoide.com
 +.apture.com
 +.apyle.com
@@ -2315,7 +2304,6 @@
 +.asahi.com
 +.asahicom.jp
 +.asakonet.co.jp
-+.ascelibrary.org
 +.asebay.com
 +.asexdoll.com
 +.asextube.net
@@ -2366,8 +2354,6 @@
 +.askstudent.com
 +.askubuntu.com
 +.askynz.net
-+.asm.org
-+.asme.org
 +.asmhentai.com
 +.asminternational.org
 +.asmr.gay
@@ -2394,7 +2380,6 @@
 +.assoass.com
 +.associates-amazon.com
 +.assylum.com
-+.astm.org
 +.asto.re
 +.astrill.com
 +.asus.com
@@ -3935,7 +3920,6 @@
 +.bmdru.com
 +.bmi.ir
 +.bmia.org
-+.bmj.com
 +.bml.info
 +.bmonkeys.net
 +.bmw
@@ -4389,7 +4373,6 @@
 +.bookdepository.com
 +.bookfi.net
 +.booking-tec.ru
-+.booking.com
 +.bookmark.xxx
 +.bookmate.ru
 +.bookmybridgestonetyre.com
@@ -4608,7 +4591,6 @@
 +.bsky.network
 +.bsky.social
 +.bspb.ru
-+.bstatic.com
 +.bsw.co.jp
 +.bsw.jp
 +.bsxm1213.pro
@@ -4866,7 +4848,6 @@
 +.cam69.com
 +.cambaddies.com
 +.cambb.xxx
-+.cambridge.org
 +.cambridgedigital.net
 +.cambridgemaths.org
 +.cambridgeschoolshakespeare.com
@@ -5034,7 +5015,6 @@
 +.cartoonsexfantazy.com
 +.cartoontube.com
 +.cartoonville.net
-+.cas.org
 +.casatibet.org.mx
 +.cash.app
 +.cash2.com
@@ -5141,7 +5121,6 @@
 +.cdjp.org
 +.cdkworkshop.com
 +.cdmatech.com
-+.cdn-apple.com
 +.cdn-cookieyes.com
 +.cdn-telegram.org
 +.cdn-terapeak.com
@@ -5562,7 +5541,6 @@
 +.clamwin.com
 +.clannad-movie.jp
 +.claravenger.com
-+.clarivate.com
 +.clash.com
 +.clashmi.app
 +.clashmini.com
@@ -7689,7 +7667,6 @@
 +.ebook.hyread.com.tw
 +.ebookforipad.com
 +.ebsco.com
-+.ebscohost.com
 +.ebtcbank.com
 +.ebuyer.com
 +.ecbsn.com
@@ -7830,7 +7807,6 @@
 +.embs.org
 +.emc.com
 +.emcs.org
-+.emerald.com
 +.emergingsolutions.com
 +.emojipedia.org
 +.emome.net
@@ -7894,7 +7870,6 @@
 +.enfamil.pt
 +.enfasmart.com
 +.engadget.com
-+.engineeringvillage.com
 +.englishfromengland.co.uk
 +.enjoyasianporn.com
 +.enjoyfuck.com
@@ -9570,7 +9545,6 @@
 +.futu2.com
 +.futu3.com
 +.futu4.com
-+.futu5.com
 +.futu6.com
 +.futu7.com
 +.futu8.com
@@ -9589,7 +9563,6 @@
 +.futuinc.com
 +.futunited.com
 +.futuniuniu.com
-+.futunn.com
 +.futuoa.com
 +.future-cs.ru
 +.futuremessage.org
@@ -11915,17 +11888,14 @@
 +.icegaytube.tv
 +.iceporn.com
 +.iceporncasting.com
-+.icevirtuallibrary.com
 +.ichat.co.in
 +.ichigocandy.com
 +.ichineseporn.com
 +.icij.org
 +.icl-fi.org
-+.icloud-content.com
 +.icloud-isupport.com
 +.icloud-sandbox.com
 +.icloud.ch
-+.icloud.com
 +.icloud.de
 +.icloud.ee
 +.icloud.fi
@@ -12051,7 +12021,6 @@
 +.ieee-uffc.org
 +.ieee-vics.org
 +.ieee.ca
-+.ieee.org
 +.ieee.tv
 +.ieeeaps.org
 +.ieeecsc.org
@@ -12739,7 +12708,6 @@
 +.ioinformatics.org
 +.iole.tv
 +.iooog.sbs
-+.iop.org
 +.ios-icloud.com
 +.iosinthecar.com
 +.iotinactionevents.com
@@ -13038,7 +13006,6 @@
 +.jable.tv
 +.jade-net-home.com
 +.jadult.net
-+.jamanetwork.com
 +.jambotube.com
 +.jamestown.org
 +.jamyangnorbu.com
@@ -13096,7 +13063,6 @@
 +.jav889.xyz
 +.jav9999.com
 +.java
-+.java.com
 +.java.net
 +.javakiba.org
 +.javbabe.net
@@ -13425,7 +13391,6 @@
 +.jsdelivr.com
 +.jsdelivr.net
 +.jstage.jst.go.jp
-+.jstor.org
 +.jstv51.com
 +.jstv52.com
 +.jstv53.com
@@ -13554,7 +13519,6 @@
 +.karayou.com
 +.kards.com
 +.karechat.ai
-+.karger.com
 +.karinahart.com
 +.karing.app
 +.karlajames.com
@@ -14909,7 +14873,6 @@
 +.mdtt-tv.sbs
 +.mdyy.de
 +.me-gay.com
-+.me.com
 +.me.me
 +.me.ns.ci
 +.meadjohnson.com
@@ -15104,7 +15067,6 @@
 +.microsoft.cat
 +.microsoft.ch
 +.microsoft.cl
-+.microsoft.com
 +.microsoft.cz
 +.microsoft.de
 +.microsoft.dk
@@ -15955,7 +15917,6 @@
 +.msauth.net
 +.mschallenge2018.com
 +.msdn.com
-+.msecnd.net
 +.msedge.net
 +.msft.info
 +.msft.net
@@ -16276,7 +16237,6 @@
 +.myyoungwifeisnude.com
 +.mzed.com
 +.mzl.la
-+.mzstatic.com
 +.n0vadesktop.com
 +.n26.com
 +.n3ro.lol
@@ -16343,7 +16303,6 @@
 +.nationwide.com
 +.nativeincolour.com.au
 +.naturalvoices.com
-+.nature.com
 +.naturemag.org
 +.naughty.com
 +.naughtyamerica.com
@@ -17194,7 +17153,6 @@
 +.nvidia.co.jp
 +.nvidia.co.kr
 +.nvidia.co.uk
-+.nvidia.com
 +.nvidia.com.au
 +.nvidia.com.br
 +.nvidia.com.mx
@@ -17308,14 +17266,12 @@
 +.odnoklassniki.ru
 +.odnoklassniki.tj
 +.odysee.com
-+.oecd-ilibrary.org
 +.oed.com
 +.oekakiskey.com
 +.oex.com
 +.office
 +.office.com
 +.office.net
-+.office365.com
 +.office365love.com
 +.office365tw.com
 +.officeoftibet.com
@@ -17585,7 +17541,6 @@
 +.optimumssl.com
 +.opus-gaming.com
 +.oracle
-+.oracle.com
 +.oraclecloud.com
 +.oraclefoundation.org
 +.oracleimg.com
@@ -17622,7 +17577,6 @@
 +.osaipo.jp
 +.osakamotion.net
 +.osano.com
-+.osapublishing.org
 +.osdn.net
 +.osfoora.com
 +.oshiete.ai
@@ -17643,7 +17597,6 @@
 +.otpbank.ru
 +.otto.de
 +.oudoll.com
-+.oup.com
 +.ouplaw.com
 +.our-notes.jp
 +.ourdearamy.com
@@ -17660,7 +17613,6 @@
 +.outingsapp.com
 +.outletbeatsshop.com
 +.outletnike.com
-+.outlook.com
 +.over18arcade.com
 +.overapple.com
 +.overcast.fm
@@ -17670,7 +17622,6 @@
 +.overplay.net
 +.oversea.istarshine.com
 +.overthumbs.com
-+.ovid.com
 +.ovpn.com
 +.ow.ly
 +.owl.li
@@ -17678,15 +17629,12 @@
 +.ownaj.com
 +.owxd.xyz
 +.oxfordaasc.com
-+.oxfordartonline.com
-+.oxfordbibliographies.com
 +.oxfordclinicalpsych.com
 +.oxforddnb.com
 +.oxfordfirstsource.com
 +.oxfordhandbooks.com
 +.oxfordlawtrove.com
 +.oxfordmedicine.com
-+.oxfordmusiconline.com
 +.oxfordpoliticstrove.com
 +.oxfordre.com
 +.oxfordreference.com
@@ -17948,7 +17896,6 @@
 +.paypal-team.com
 +.paypal-viewpoints.net
 +.paypal.ca
-+.paypal.com
 +.paypal.com.hk
 +.paypal.com.sg
 +.paypal.hk
@@ -17984,7 +17931,6 @@
 +.paypalnetwork.info
 +.paypalnetwork.net
 +.paypalnetwork.org
-+.paypalobjects.com
 +.paypalonline.net
 +.paypalonline.org
 +.paypalprepagata.com
@@ -18413,7 +18359,6 @@
 +.pmatehunter.com
 +.pmem.org
 +.pmem.us
-+.pnas.org
 +.po-kaki-to.com
 +.po2b.com
 +.pobeda.page
@@ -19018,7 +18963,6 @@
 +.propertysex.com
 +.proporn.com
 +.proptiger.com
-+.proquest.com
 +.pros.ee
 +.proseries.com
 +.prosiben.de
@@ -19815,7 +19759,6 @@
 +.rs1024.com
 +.rs2022.com
 +.rsb.ru
-+.rsc.org
 +.rsdlmonitor.com
 +.rsf-chinese.org
 +.rsf.org
@@ -19964,7 +19907,6 @@
 +.s-cashonmobile.com
 +.s-cute.com
 +.s-dc-msedge.net
-+.s-microsoft.com
 +.s-msedge.net
 +.s-msft.com
 +.s-msn.com
@@ -20002,7 +19944,6 @@
 +.saffrontech.com
 +.sagabank.co.jp
 +.sage-observability.tech
-+.sagepub.com
 +.sagernet.org
 +.sahabatsetiasmartone.com
 +.saiganak.com
@@ -20176,7 +20117,6 @@
 +.sci.hubg.org
 +.science.com
 +.science.org
-+.sciencedirect.com
 +.sciencedirectassets.com
 +.sciencemag.org
 +.scienceonline.org
@@ -20189,7 +20129,6 @@
 +.scnsrc.me
 +.scolle.net
 +.scoop.sh
-+.scopus.com
 +.scorecardresearch.com
 +.scoreclassics.com
 +.scorediscounts.club
@@ -20728,7 +20667,6 @@
 +.shwebank.com
 +.shymysex.com
 +.shywifeswap.com
-+.siam.org
 +.sibreal.org
 +.sibsoc.ru
 +.sidelinesnews.com
@@ -21271,7 +21209,6 @@
 +.spicywriter.com
 +.spideroak.com
 +.spiderpool.com
-+.spiedigitallibrary.org
 +.spigotmc.org
 +.spiritofecstasy.com
 +.spizoo.com
@@ -21306,8 +21243,6 @@
 +.spreaker.com
 +.spring4u.info
 +.springboardplatform.com
-+.springer.com
-+.springerlink.com
 +.springernature.com
 +.springwood.me
 +.sprinklesapp.com
@@ -21517,7 +21452,6 @@
 +.stcroixmosquitoproject.com
 +.stealthex.io
 +.steam-api.com
-+.steam-chat.com
 +.steam.apac.qtlglb.com
 +.steam.cdn.on.net
 +.steam.cdn.orcon.net.nz
@@ -21529,20 +21463,15 @@
 +.steam.tv
 +.steamcommunity.com
 +.steamconnecttest.com
-+.steamcontent.com
 +.steamdb.info
 +.steamdeck.com
-+.steamgames.com
 +.steaminventoryhelper.com
 +.steamladder.com
 +.steamofporn.com
 +.steamos.cloud
 +.steampeek.hu
-+.steampowered.com
 +.steamserver.net
-+.steamstatic.com
 +.steamunlocked.net
-+.steamusercontent.com
 +.steamygamer.com
 +.steel-storm.com
 +.steelbrick.com
@@ -21938,7 +21867,6 @@
 +.tandberg-china.com
 +.tandberg.com
 +.tandf.co.uk
-+.tandfonline.com
 +.tanflix.com
 +.tanks.gg
 +.tantaly.com
@@ -23937,7 +23865,6 @@
 +.visualstudio-staging.com
 +.visualstudio.co
 +.visualstudio.co.uk
-+.visualstudio.com
 +.visualstudio.eu
 +.visualstudio.net
 +.vitukali.com
@@ -24016,7 +23943,6 @@
 +.vmw.com
 +.vmware-cloudmanagement.com
 +.vmware-techcenter.com
-+.vmware.com
 +.vmware20mosaic.com
 +.vmwareausnews.com
 +.vmwarecertificationvideos.com
@@ -24565,7 +24491,6 @@
 +.webobjects.de
 +.webobjects.eu
 +.webobjects.net
-+.webofknowledge.com
 +.webofscience.com
 +.webpass.net
 +.webpkgcache.com
@@ -24616,7 +24541,6 @@
 +.westerndigital.com
 +.westernunion.ru
 +.westernwolves.com
-+.westlaw.com
 +.westpoint.edu
 +.wet-ass-pussy.com
 +.wetandpuffy.com
@@ -24794,7 +24718,6 @@
 +.wildfanny.com
 +.wildfreevideos.com
 +.wildxxxhardcore.com
-+.wiley.com
 +.wiliberes.ru
 +.willberiess.ru
 +.willberis.ru
@@ -24804,7 +24727,6 @@
 +.wimpmusic.com
 +.windows
 +.windows-int.net
-+.windows.com
 +.windows.net
 +.windows.nl
 +.windows8.hk
@@ -24815,7 +24737,6 @@
 +.windowsphone.com
 +.windowssearch.com
 +.windowsuem.com
-+.windowsupdate.com
 +.windscribe.com
 +.windsurf.build
 +.windsurf.com
@@ -24946,7 +24867,6 @@
 +.worldofwarships.asia
 +.worldofwarships.com
 +.worldpornvideos.com
-+.worldscientific.com
 +.worldsecureemail.com
 +.worldsecuresystems.com
 +.worldseriesofwarzone.com

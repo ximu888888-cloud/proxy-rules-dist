@@ -1,5 +1,14 @@
++.apple-relay.akamaized.net
++.apple-relay.apple.com
++.apple-relay.cloudflare.com
++.apple-relay.fastly-edge.com
++.apple-relay.mask.apple-dns.net
 +.github.com
 +.githubassets.com
 +.githubusercontent.com
 +.t.me
++.tdesktop.com
++.telegra.ph
++.telegram.me
 +.telegram.org
++.telesco.pe

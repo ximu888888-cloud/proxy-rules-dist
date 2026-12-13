@@ -1,5 +1,5 @@
 # 自建规则集：ai（策略 PROXY）
-# 条数：332  生成时间：2026-12-13T11:04:41Z
+# 条数：331  生成时间：2026-12-13T11:43:56Z
 # 来源：custom/ai.list, https://raw.githubusercontent.com/VPSDance/ai-proxy-rules/main/rules/shadowrocket/global.list
 
 DOMAIN-SUFFIX,abtestvm-sg.bytedance.com
@@ -78,6 +78,7 @@ DOMAIN-SUFFIX,comfyregistry.org
 DOMAIN-SUFFIX,commandcode.ai
 DOMAIN-SUFFIX,console.aws.a2z.com
 DOMAIN-SUFFIX,continue.dev
+DOMAIN-SUFFIX,copilot.bing.com
 DOMAIN-SUFFIX,copilot.microsoft.com
 DOMAIN-SUFFIX,coze.com
 DOMAIN-SUFFIX,crewai.com
@@ -303,7 +304,6 @@ DOMAIN,idetoolkits-hostedfiles.amazonaws.com
 DOMAIN,idetoolkits.amazonwebservices.com
 DOMAIN,in.appcenter.ms
 DOMAIN,llama.developer.meta.com
-DOMAIN,location.microsoft.com
 DOMAIN,notebooklm-pa.googleapis.com
 DOMAIN,notebooklm.googleapis.com
 DOMAIN,odc.officeapps.live.com
@@ -316,7 +316,6 @@ DOMAIN,pplx-res.cloudinary.com
 DOMAIN,production-copilot-host-westus.webpubsub.azure.com
 DOMAIN,production-openaicom-storage.azureedge.net
 DOMAIN,q-developer-integration.us-east-1.api.aws
-DOMAIN,self.events.data.microsoft.com
 DOMAIN,servd-anthropic-website.b-cdn.net
 DOMAIN,static.cloudflareinsights.com
 DOMAIN,storage.googleapis.com

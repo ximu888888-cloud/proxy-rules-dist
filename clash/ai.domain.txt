@@ -74,6 +74,7 @@
 +.commandcode.ai
 +.console.aws.a2z.com
 +.continue.dev
++.copilot.bing.com
 +.copilot.microsoft.com
 +.coze.com
 +.crewai.com
@@ -299,7 +300,6 @@ idetoolkits-hostedfiles.amazonaws.com
 idetoolkits.amazonwebservices.com
 in.appcenter.ms
 llama.developer.meta.com
-location.microsoft.com
 notebooklm-pa.googleapis.com
 notebooklm.googleapis.com
 odc.officeapps.live.com
@@ -312,7 +312,6 @@ pplx-res.cloudinary.com
 production-copilot-host-westus.webpubsub.azure.com
 production-openaicom-storage.azureedge.net
 q-developer-integration.us-east-1.api.aws
-self.events.data.microsoft.com
 servd-anthropic-website.b-cdn.net
 static.cloudflareinsights.com
 storage.googleapis.com

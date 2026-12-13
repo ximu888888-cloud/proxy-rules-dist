@@ -1,11 +1,27 @@
 {
-  "generated_at": "2026-12-13T11:04:41Z",
-  "content_hash": "57505e15039dd4aaab4729b0c09840aec446549a78d2a82ed95dcc2c4c622fa1",
+  "generated_at": "2026-12-13T11:43:56Z",
+  "content_hash": "607a07cb414e3cd7a6f1d00b9c784c5b3e1c99228dc7fd5854d6d4e230ed7889",
   "url_base": "https://cdn.jsdelivr.net/gh/ximu888888-cloud/proxy-rules-dist@main",
   "sets": {
+    "custom-priority-proxy": {
+      "policy": "PROXY",
+      "count": 1,
+      "upstream_accepted": 0,
+      "by_type": {
+        "DOMAIN-SUFFIX": 1
+      },
+      "custom": {
+        "file": "(auto) more specific custom rules",
+        "accepted": 1,
+        "dropped": {}
+      },
+      "sources": [],
+      "overridden_by_custom": 0
+    },
     "reject": {
       "policy": "REJECT",
       "count": 0,
+      "upstream_accepted": 0,
       "by_type": {},
       "custom": {
         "file": "custom/reject.list",
@@ -17,13 +33,15 @@
     },
     "custom-direct": {
       "policy": "DIRECT",
-      "count": 9,
+      "count": 85,
+      "upstream_accepted": 0,
       "by_type": {
-        "DOMAIN-SUFFIX": 9
+        "DOMAIN-SUFFIX": 80,
+        "DOMAIN": 5
       },
       "custom": {
         "file": "custom/direct.list",
-        "accepted": 9,
+        "accepted": 85,
         "dropped": {}
       },
       "sources": [],
@@ -31,14 +49,16 @@
     },
     "custom-proxy": {
       "policy": "PROXY",
-      "count": 12,
+      "count": 25,
+      "upstream_accepted": 0,
       "by_type": {
-        "DOMAIN-SUFFIX": 5,
-        "IP-CIDR": 7
+        "DOMAIN-SUFFIX": 14,
+        "IP-CIDR": 8,
+        "IP-CIDR6": 3
       },
       "custom": {
         "file": "custom/proxy.list",
-        "accepted": 12,
+        "accepted": 25,
         "dropped": {}
       },
       "sources": [],
@@ -46,17 +66,18 @@
     },
     "ai": {
       "policy": "PROXY",
-      "count": 332,
+      "count": 331,
+      "upstream_accepted": 335,
       "by_type": {
-        "DOMAIN-SUFFIX": 259,
-        "DOMAIN": 62,
+        "DOMAIN-SUFFIX": 260,
+        "DOMAIN": 60,
         "DOMAIN-KEYWORD": 5,
         "IP-CIDR": 4,
         "IP-CIDR6": 2
       },
       "custom": {
         "file": "custom/ai.list",
-        "accepted": 16,
+        "accepted": 17,
         "dropped": {}
       },
       "sources": [
@@ -70,17 +91,20 @@
           }
         }
       ],
-      "overridden_by_custom": 0
+      "overridden_by_custom": 2
     },
     "apple": {
       "policy": "DIRECT",
-      "count": 216,
+      "count": 110,
+      "upstream_accepted": 218,
       "by_type": {
-        "DOMAIN-SUFFIX": 216
+        "DOMAIN-SUFFIX": 106,
+        "IP-CIDR": 1,
+        "IP-CIDR6": 3
       },
       "custom": {
         "file": "custom/apple.list",
-        "accepted": 2,
+        "accepted": 18,
         "dropped": {}
       },
       "sources": [
@@ -101,9 +125,10 @@
     },
     "proxy": {
       "policy": "PROXY",
-      "count": 26633,
+      "count": 26553,
+      "upstream_accepted": 27312,
       "by_type": {
-        "DOMAIN-SUFFIX": 26534,
+        "DOMAIN-SUFFIX": 26454,
         "DOMAIN": 99
       },
       "custom": {
@@ -119,11 +144,12 @@
           "dropped": {}
         }
       ],
-      "overridden_by_custom": 0
+      "overridden_by_custom": 107
     },
     "direct": {
       "policy": "DIRECT",
       "count": 108490,
+      "upstream_accepted": 108645,
       "by_type": {
         "DOMAIN-SUFFIX": 108083,
         "DOMAIN": 407
@@ -146,6 +172,7 @@
     "cncidr": {
       "policy": "DIRECT",
       "count": 5431,
+      "upstream_accepted": 5431,
       "by_type": {
         "IP-CIDR": 4139,
         "IP-CIDR6": 1292
