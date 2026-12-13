@@ -1,0 +1,169 @@
+{
+  "generated_at": "2026-12-13T11:04:41Z",
+  "content_hash": "57505e15039dd4aaab4729b0c09840aec446549a78d2a82ed95dcc2c4c622fa1",
+  "url_base": "https://cdn.jsdelivr.net/gh/ximu888888-cloud/proxy-rules-dist@main",
+  "sets": {
+    "reject": {
+      "policy": "REJECT",
+      "count": 0,
+      "by_type": {},
+      "custom": {
+        "file": "custom/reject.list",
+        "accepted": 0,
+        "dropped": {}
+      },
+      "sources": [],
+      "overridden_by_custom": 0
+    },
+    "custom-direct": {
+      "policy": "DIRECT",
+      "count": 9,
+      "by_type": {
+        "DOMAIN-SUFFIX": 9
+      },
+      "custom": {
+        "file": "custom/direct.list",
+        "accepted": 9,
+        "dropped": {}
+      },
+      "sources": [],
+      "overridden_by_custom": 0
+    },
+    "custom-proxy": {
+      "policy": "PROXY",
+      "count": 12,
+      "by_type": {
+        "DOMAIN-SUFFIX": 5,
+        "IP-CIDR": 7
+      },
+      "custom": {
+        "file": "custom/proxy.list",
+        "accepted": 12,
+        "dropped": {}
+      },
+      "sources": [],
+      "overridden_by_custom": 0
+    },
+    "ai": {
+      "policy": "PROXY",
+      "count": 332,
+      "by_type": {
+        "DOMAIN-SUFFIX": 259,
+        "DOMAIN": 62,
+        "DOMAIN-KEYWORD": 5,
+        "IP-CIDR": 4,
+        "IP-CIDR6": 2
+      },
+      "custom": {
+        "file": "custom/ai.list",
+        "accepted": 16,
+        "dropped": {}
+      },
+      "sources": [
+        {
+          "url": "https://raw.githubusercontent.com/VPSDance/ai-proxy-rules/main/rules/shadowrocket/global.list",
+          "sha256": "1a199d788152dbfaf0b95e2f167b7363e8054b76905415750e3cec1630b97b0f",
+          "accepted": 335,
+          "dropped": {
+            "type:PROCESS-NAME": 23,
+            "type:IP-ASN": 3
+          }
+        }
+      ],
+      "overridden_by_custom": 0
+    },
+    "apple": {
+      "policy": "DIRECT",
+      "count": 216,
+      "by_type": {
+        "DOMAIN-SUFFIX": 216
+      },
+      "custom": {
+        "file": "custom/apple.list",
+        "accepted": 2,
+        "dropped": {}
+      },
+      "sources": [
+        {
+          "url": "https://raw.githubusercontent.com/Loyalsoldier/surge-rules/release/apple.txt",
+          "sha256": "0afd48c209dfb09bedb6dac3ed5e17c6fea1697f4dbf1ada4aa2bd63def29028",
+          "accepted": 165,
+          "dropped": {}
+        },
+        {
+          "url": "https://raw.githubusercontent.com/Loyalsoldier/surge-rules/release/icloud.txt",
+          "sha256": "ef604336e635c0d8951dfe925f37cf39853274f87ee52283bec0a244c709a77d",
+          "accepted": 53,
+          "dropped": {}
+        }
+      ],
+      "overridden_by_custom": 0
+    },
+    "proxy": {
+      "policy": "PROXY",
+      "count": 26633,
+      "by_type": {
+        "DOMAIN-SUFFIX": 26534,
+        "DOMAIN": 99
+      },
+      "custom": {
+        "file": null,
+        "accepted": 0,
+        "dropped": {}
+      },
+      "sources": [
+        {
+          "url": "https://raw.githubusercontent.com/Loyalsoldier/surge-rules/release/proxy.txt",
+          "sha256": "2b4221a129cd32829a1fadcd88ecc29e3dacd8506b9f7f5a538dce7996d3b763",
+          "accepted": 27312,
+          "dropped": {}
+        }
+      ],
+      "overridden_by_custom": 0
+    },
+    "direct": {
+      "policy": "DIRECT",
+      "count": 108490,
+      "by_type": {
+        "DOMAIN-SUFFIX": 108083,
+        "DOMAIN": 407
+      },
+      "custom": {
+        "file": null,
+        "accepted": 0,
+        "dropped": {}
+      },
+      "sources": [
+        {
+          "url": "https://raw.githubusercontent.com/Loyalsoldier/surge-rules/release/direct.txt",
+          "sha256": "c2f1aba43d2b1d5b8adf440e96136052cff6293b4deb30e33a35b5bd7b3c8c73",
+          "accepted": 108645,
+          "dropped": {}
+        }
+      ],
+      "overridden_by_custom": 0
+    },
+    "cncidr": {
+      "policy": "DIRECT",
+      "count": 5431,
+      "by_type": {
+        "IP-CIDR": 4139,
+        "IP-CIDR6": 1292
+      },
+      "custom": {
+        "file": null,
+        "accepted": 0,
+        "dropped": {}
+      },
+      "sources": [
+        {
+          "url": "https://raw.githubusercontent.com/Loyalsoldier/surge-rules/release/cncidr.txt",
+          "sha256": "ad0a82176b44fe1e21a7377e2d905e6d6cbd4a9a84c4806c476afc3b059d2e35",
+          "accepted": 5431,
+          "dropped": {}
+        }
+      ],
+      "overridden_by_custom": 0
+    }
+  }
+}

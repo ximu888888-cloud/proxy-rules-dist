@@ -1,0 +1,9 @@
++.12306.cn
++.95516.com
++.alipay-eco.com
++.alipay.com
++.alipayobjects.com
++.deepseek.com
++.gov.cn
++.tenpay.com
++.unionpay.com

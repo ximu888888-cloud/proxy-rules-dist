@@ -1,0 +1,91 @@
+# 自建规则 —— OpenClash 片段，由 scripts/build.py 生成
+# 生成时间：2026-12-13T11:04:41Z
+# 用法：把 rule-providers 合并进配置；rules 放在订阅自带规则之前。
+# 策略组名称在 sources.json 的 policies.openclash 里改成你 OpenClash 里实际的组名。
+# 末尾的 GEOIP / MATCH 以注释给出，订阅配置里已有时不要重复。
+
+rule-providers:
+  my-custom-direct-domain:
+    type: http
+    behavior: domain
+    format: text
+    url: https://cdn.jsdelivr.net/gh/ximu888888-cloud/proxy-rules-dist@main/clash/custom-direct.domain.txt
+    path: ./rule_provider/my-custom-direct-domain.txt
+    interval: 86400
+  my-custom-proxy-domain:
+    type: http
+    behavior: domain
+    format: text
+    url: https://cdn.jsdelivr.net/gh/ximu888888-cloud/proxy-rules-dist@main/clash/custom-proxy.domain.txt
+    path: ./rule_provider/my-custom-proxy-domain.txt
+    interval: 86400
+  my-custom-proxy-ipcidr:
+    type: http
+    behavior: ipcidr
+    format: text
+    url: https://cdn.jsdelivr.net/gh/ximu888888-cloud/proxy-rules-dist@main/clash/custom-proxy.ipcidr.txt
+    path: ./rule_provider/my-custom-proxy-ipcidr.txt
+    interval: 86400
+  my-ai-domain:
+    type: http
+    behavior: domain
+    format: text
+    url: https://cdn.jsdelivr.net/gh/ximu888888-cloud/proxy-rules-dist@main/clash/ai.domain.txt
+    path: ./rule_provider/my-ai-domain.txt
+    interval: 86400
+  my-ai-ipcidr:
+    type: http
+    behavior: ipcidr
+    format: text
+    url: https://cdn.jsdelivr.net/gh/ximu888888-cloud/proxy-rules-dist@main/clash/ai.ipcidr.txt
+    path: ./rule_provider/my-ai-ipcidr.txt
+    interval: 86400
+  my-ai-classical:
+    type: http
+    behavior: classical
+    format: text
+    url: https://cdn.jsdelivr.net/gh/ximu888888-cloud/proxy-rules-dist@main/clash/ai.classical.txt
+    path: ./rule_provider/my-ai-classical.txt
+    interval: 86400
+  my-apple-domain:
+    type: http
+    behavior: domain
+    format: text
+    url: https://cdn.jsdelivr.net/gh/ximu888888-cloud/proxy-rules-dist@main/clash/apple.domain.txt
+    path: ./rule_provider/my-apple-domain.txt
+    interval: 86400
+  my-proxy-domain:
+    type: http
+    behavior: domain
+    format: text
+    url: https://cdn.jsdelivr.net/gh/ximu888888-cloud/proxy-rules-dist@main/clash/proxy.domain.txt
+    path: ./rule_provider/my-proxy-domain.txt
+    interval: 86400
+  my-direct-domain:
+    type: http
+    behavior: domain
+    format: text
+    url: https://cdn.jsdelivr.net/gh/ximu888888-cloud/proxy-rules-dist@main/clash/direct.domain.txt
+    path: ./rule_provider/my-direct-domain.txt
+    interval: 86400
+  my-cncidr-ipcidr:
+    type: http
+    behavior: ipcidr
+    format: text
+    url: https://cdn.jsdelivr.net/gh/ximu888888-cloud/proxy-rules-dist@main/clash/cncidr.ipcidr.txt
+    path: ./rule_provider/my-cncidr-ipcidr.txt
+    interval: 86400
+
+rules:
+  - RULE-SET,my-custom-direct-domain,DIRECT
+  - RULE-SET,my-custom-proxy-domain,PROXY
+  - RULE-SET,my-custom-proxy-ipcidr,PROXY,no-resolve
+  - RULE-SET,my-ai-domain,PROXY
+  - RULE-SET,my-ai-ipcidr,PROXY,no-resolve
+  - RULE-SET,my-ai-classical,PROXY
+  - RULE-SET,my-apple-domain,DIRECT
+  - RULE-SET,my-proxy-domain,PROXY
+  - RULE-SET,my-direct-domain,DIRECT
+  - RULE-SET,my-cncidr-ipcidr,DIRECT
+  # - GEOIP,CN,DIRECT
+  # - MATCH,PROXY
