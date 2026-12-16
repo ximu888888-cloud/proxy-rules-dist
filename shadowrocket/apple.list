@@ -1,5 +1,5 @@
 # 自建规则集：apple（策略 DIRECT）
-# 条数：110  生成时间：2026-12-15T23:32:01Z
+# 条数：110  生成时间：2026-12-16T22:47:13Z
 # 来源：custom/apple.list, https://raw.githubusercontent.com/Loyalsoldier/surge-rules/release/apple.txt, https://raw.githubusercontent.com/Loyalsoldier/surge-rules/release/icloud.txt
 
 DOMAIN-SUFFIX,aaplimg.com
