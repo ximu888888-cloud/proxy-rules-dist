@@ -762,6 +762,7 @@
 +.addtodropbox.com
 +.addyoutube.com
 +.adelaidenow.com.au
++.adfox.ru
 +.adgoogle.net
 +.adguard-dns.com
 +.adguard-dns.io
@@ -862,6 +863,7 @@
 +.adidasusnews.com
 +.adinst.com
 +.admeld.com
++.admetrica.ru
 +.admob-cn.com
 +.admob.com
 +.adobe-aemassets-value.com
@@ -911,8 +913,13 @@
 +.adpl.org.hk
 +.adporn.cc
 +.adpornu.xyz
++.ads-pixiv.net
 +.ads-twitter.com
++.adsadvisor.io
 +.adsense.com
++.adsensecustomsearchads.com
++.adsenseformobileapps.com
++.adsgram.ai
 +.adskcloud.com
 +.adskcloud.net
 +.adskeng.net
@@ -988,6 +995,10 @@
 +.adventuresbydisney.com
 +.advertfan.com
 +.advertisercommunity.com
++.advertiserscommunity.com
++.adwords-community.com
++.adwords.com
++.adwordsexpress.com
 +.adx.promo
 +.aebn.com
 +.aecexcellence.com
@@ -1556,6 +1567,7 @@
 +.amatura.com
 +.amazingcuckold.com
 +.amazon
++.amazon-adsystem.com
 +.amazon-fashions.com
 +.amazon-jp-recruiting.com
 +.amazon-lantern.com
@@ -1854,6 +1866,8 @@
 +.apornotube.net
 +.aporntv.com
 +.apornvideo.com
++.app-ads-services.com
++.app-analytics-services-att.com
 +.app-analytics-services.com
 +.app-dynamics.com
 +.app-measurement-cn.com
@@ -2210,6 +2224,7 @@
 +.appstore.hk
 +.appstore.my
 +.appstore.ph
++.apptracer.ru
 +.appule.com
 +.appye.com
 +.appyq.com
@@ -3632,6 +3647,7 @@
 +.bing.com
 +.bing.net
 +.bing123.com
++.bingads.com
 +.bingagencyawards.com
 +.bingapis.com
 +.bingapistatistics.com
@@ -3909,6 +3925,7 @@
 +.bluefootcms.com
 +.bluehatil.com
 +.bluehatnights.com
++.bluekai.com
 +.bluemix.com
 +.bluemix.net
 +.bluestacks.com
@@ -4575,6 +4592,7 @@
 +.brookings.edu
 +.brotli.org
 +.brourou.com
++.browser.events.data.msn.cn
 +.browser.kagi.com
 +.browser.run
 +.browserleaks.com
@@ -5542,6 +5560,7 @@
 +.clamwin.com
 +.clannad-movie.jp
 +.claravenger.com
++.clarity.ms
 +.clash.com
 +.clashmi.app
 +.clashmini.com
@@ -5581,7 +5600,6 @@
 +.click-url.com
 +.clickedu.co.uk
 +.clickserve.cc-dt.com
-+.clickserver.googleads.com
 +.climate-server.com
 +.cline.bot
 +.clinica-tibet.ru
@@ -6157,6 +6175,7 @@
 +.cw.com.tw
 +.cwcams.com
 +.cxacg.com
++.cxhub.ru
 +.cy22.tv
 +.cyber-bay.info
 +.cyber-bay.org
@@ -6563,6 +6582,7 @@
 +.deluxe.com.hk
 +.delvenetworks.com
 +.demandware.com
++.demdex.net
 +.demo.unlock-music.dev
 +.democracy.earth
 +.demonoid.is
@@ -7105,6 +7125,9 @@
 +.doubibackup.com
 +.doubiyunbackup.com
 +.doubleclick-cn.net
++.doubleclick.cn
++.doubleclick.com
++.doubleclick.ne.jp
 +.doubleclick.net
 +.doublethinklab.org
 +.douchi.space
@@ -8320,6 +8343,7 @@
 +.facebook30.net
 +.facebook30.org
 +.facebook4business.com
++.facebookads.com
 +.facebookadvertisingsecrets.com
 +.facebookappcenter.info
 +.facebookappcenter.net
@@ -9099,6 +9123,7 @@
 +.fountmedia.io
 +.fourthinternational.org
 +.fourthns.systems
++.fout.jp
 +.fox
 +.fox-corporation.com
 +.fox-news.com
@@ -10125,6 +10150,7 @@
 +.gmoney.org
 +.gmopg.jp
 +.gmosign.com
++.gmossp-sp.jp
 +.gmossp.jp
 +.gmp4.com
 +.gnai-dh.sbs
@@ -10443,8 +10469,12 @@
 +.google.vu
 +.google.ws
 +.googleacquisitionmigration.com
++.googleadapis.com
++.googleads-cn.com
++.googleads.com
 +.googleadservices-cn.com
 +.googleadservices.com
++.googleadsserving.cn
 +.googleanalytics.com
 +.googleapis-cn.com
 +.googleapis.cn
@@ -11830,6 +11860,7 @@
 +.i-book.net
 +.i-cable.com
 +.i-cablecomm.com
++.i-mobile.co.jp
 +.i-o-u.info
 +.i-scmp.com
 +.i.111666.best
@@ -12211,6 +12242,7 @@
 +.iloveinterracial.com
 +.ilovelongtoes.com
 +.ilovexs.com
++.im-apps.net
 +.im88.tw
 +.imac-apple.com
 +.imac-applecomputer.com
@@ -12279,6 +12311,7 @@
 +.imovie.eu
 +.imoviegallery.com
 +.imoviestage.com
++.impact-ad.jp
 +.impactdesignhub.com
 +.imperialbusiness.school
 +.imperiodefamosas.com
@@ -13854,6 +13887,7 @@
 +.labo.wovs.tk
 +.lacomics.org
 +.ladies.com
++.ladsp.com
 +.ladybaba.net
 +.ladyboygold.com
 +.ladyboygold.eu
@@ -15053,6 +15087,8 @@
 +.mickey.tv
 +.mickybells.com
 +.micoach.com
++.microad.co.jp
++.microad.jp
 +.microbit.org
 +.microsoft
 +.microsoft-falcon.io
@@ -15101,6 +15137,7 @@
 +.microsoft365.com
 +.microsoftaccountguard.com
 +.microsoftadc.com
++.microsoftads.com
 +.microsoftadvertising.com
 +.microsoftadvertisingregionalawards.com
 +.microsoftaffiliates.com
@@ -15607,6 +15644,7 @@
 +.mobileview.page
 +.mobilevrxxx.com
 +.mobileways.de
++.mobilism.org
 +.mobimon.com.tw
 +.mobmyanmar.com
 +.moby.to
@@ -15915,6 +15953,7 @@
 +.ms365surfaceoffer.com
 +.ms4dre.com
 +.msa-it.org
++.msads.net
 +.msauth.net
 +.mschallenge2018.com
 +.msdn.com
@@ -16056,6 +16095,7 @@
 +.my45.com
 +.my9nj.com
 +.myaccountglobalcash.com
++.myadx.net
 +.myamateurgirls.net
 +.myamateurtv.com
 +.myapelsin.ru
@@ -16388,6 +16428,7 @@
 +.nekora.main.jp
 +.nekoslovakia.net
 +.nekoxxx.com
++.nelreports.net
 +.nenastran.com
 +.nenitas.club
 +.nentindo.net
@@ -17475,6 +17516,7 @@
 +.open.firstory.me
 +.openai.com
 +.openai.org
++.openaifoundation.org
 +.openaimerge.com
 +.openamt.com
 +.openapiplatform.com
@@ -19228,6 +19270,7 @@
 +.qwant.de
 +.qwant.fr
 +.qwant.it
++.qwapi.com
 +.qwen.ai
 +.qwen.com
 +.qwenlm.ai
@@ -19965,6 +20008,8 @@
 +.sambaporno.com
 +.samsung
 +.samsung.com
++.samsungadhub.com
++.samsungads.com
 +.samsungapps.com
 +.samsungcloud.com
 +.samsungconsent.com
@@ -20273,6 +20318,7 @@
 +.services-exchange.com
 +.serviceshp.com
 +.servicetalk.io
++.serving-sys.com
 +.serviporno.com
 +.sesawe.net
 +.seselah.com
@@ -20912,6 +20958,7 @@
 +.snap-dev.net
 +.snap-telemetry.io
 +.snap.com
++.snapads.com
 +.snapchat.com
 +.snapcraft.io
 +.snapdragon.cn
@@ -20943,6 +20990,7 @@
 +.soccerfanz.com.my
 +.soccerfinancier.ca
 +.soccermatchpass.com
++.socdm.com
 +.social.com
 +.social.datalabour.com
 +.social.edu.ci
@@ -21815,6 +21863,7 @@
 +.t66y.com
 +.taa-usa.org
 +.taaze.tw
++.tabbit.ai
 +.taboola.com
 +.tabooporn.tv
 +.tabooporns.com
@@ -22637,6 +22686,7 @@
 +.tpi.org.tw
 +.tpornstars.com
 +.tr.com
++.trace-flow.ru
 +.tracfone.com
 +.tracker.gg
 +.tracker.network
@@ -22815,6 +22865,7 @@
 +.tubeislam.com
 +.tubelombia.net
 +.tubemature.tv
++.tubemogul.com
 +.tubemovies4k.com
 +.tubeorigin.com
 +.tubepatrol.org
@@ -23887,6 +23938,7 @@
 +.vixvids.to
 +.vjav.com
 +.vjmedia.com.hk
++.vk-analytics.ru
 +.vk-apps.com
 +.vk-apps.ru
 +.vk-cdn.me
@@ -24511,6 +24563,8 @@
 +.webtoons.com
 +.webtoonscorp.com
 +.webtype.com
++.webvisor.com
++.webvisor.org
 +.webwarper.net
 +.wechatlawsuit.com
 +.weebly.com
@@ -25601,6 +25655,7 @@
 +.yaddal.tv
 +.yadi.sk
 +.yadori.club
++.yads.tech
 +.yaeby.info
 +.yaeby.pro
 +.yahoo
@@ -25775,6 +25830,7 @@
 +.yande.re
 +.yandex
 +.yandex-bank.net
++.yandex-metrica.ru
 +.yandex-team.com
 +.yandex-team.ru
 +.yandex.aero
@@ -25825,7 +25881,9 @@
 +.yandexdataschool.ru
 +.yandexgo.com
 +.yandexlyceum.ru
++.yandexmetrica.com
 +.yandexwebcache.net
++.yango-ads.com
 +.yango-b2b.com
 +.yango-team.com
 +.yango-tech.com
@@ -26472,6 +26530,7 @@ aurora-customization-usw2.lithium.com
 bbs.boingboing.net
 beck-online.beck.de
 blizzard.nefficient.co.kr
+browser-intake-datadoghq.com
 bybit.ada.support
 cbsi.live.ott.irdeto.com
 cbsplaylistserver.aws.syncbak.com
@@ -26521,9 +26580,11 @@ ntp7.ntp-servers.net
 ntppool1.time.nl
 ntppool2.time.nl
 ood.opsource.net
+openai.qualtrics.com
 p16-tiktok-dm-sticker-sign-sg.ibyteimg.com
 public-us-pingsx.api.clonoth.com
 q676790b.pmhcjk.com
+report.ap.yandex-net.ru
 rink.hockeyapp.net
 roovza-launches.appsflyersdk.com
 roovza.inapps.appsflyersdk.com

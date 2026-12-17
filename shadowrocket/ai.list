@@ -1,5 +1,5 @@
 # 自建规则集：ai（策略 PROXY）
-# 条数：332  生成时间：2026-12-16T22:47:13Z
+# 条数：333  生成时间：2026-12-17T22:46:32Z
 # 来源：custom/ai.list, https://raw.githubusercontent.com/VPSDance/ai-proxy-rules/main/rules/shadowrocket/global.list
 
 DOMAIN-SUFFIX,abtestvm-sg.bytedance.com
@@ -198,6 +198,7 @@ DOMAIN-SUFFIX,openai.com.cdn.cloudflare.net
 DOMAIN-SUFFIX,openai.org
 DOMAIN-SUFFIX,openaiapi-site.azureedge.net
 DOMAIN-SUFFIX,openaicom.imgix.net
+DOMAIN-SUFFIX,openaifoundation.org
 DOMAIN-SUFFIX,openaimerge.com
 DOMAIN-SUFFIX,openart.ai
 DOMAIN-SUFFIX,openclaw.ai

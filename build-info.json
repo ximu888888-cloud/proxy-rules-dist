@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-16T22:47:13Z",
-  "content_hash": "5b2e6ddf5f7e178688b4d6446b54163247ef6f9ebd8bf97250931f5885a81924",
+  "generated_at": "2026-12-17T22:46:32Z",
+  "content_hash": "5a96242d91c836e7ec13f3b9c4375d6fca69e2a13c961b471b4f8cec0ff412d6",
   "url_base": "https://cdn.jsdelivr.net/gh/ximu888888-cloud/proxy-rules-dist@main",
   "sets": {
     "custom-priority-proxy": {
@@ -66,10 +66,10 @@
     },
     "ai": {
       "policy": "PROXY",
-      "count": 332,
-      "upstream_accepted": 336,
+      "count": 333,
+      "upstream_accepted": 337,
       "by_type": {
-        "DOMAIN-SUFFIX": 261,
+        "DOMAIN-SUFFIX": 262,
         "DOMAIN": 60,
         "DOMAIN-KEYWORD": 5,
         "IP-CIDR": 4,
@@ -83,8 +83,8 @@
       "sources": [
         {
           "url": "https://raw.githubusercontent.com/VPSDance/ai-proxy-rules/main/rules/shadowrocket/global.list",
-          "sha256": "646da4fa89d732fde135cec6d2e56a8a3000114d4f99a5b2ece3e4a51edaee6f",
-          "accepted": 336,
+          "sha256": "4543a83c76ded1cb4366752600fff22d357d46f4df7da80bfe520472fef0996a",
+          "accepted": 337,
           "dropped": {
             "type:PROCESS-NAME": 23,
             "type:IP-ASN": 3
@@ -116,7 +116,7 @@
         },
         {
           "url": "https://raw.githubusercontent.com/Loyalsoldier/surge-rules/release/icloud.txt",
-          "sha256": "ef604336e635c0d8951dfe925f37cf39853274f87ee52283bec0a244c709a77d",
+          "sha256": "e63dc725673260d3bb0f5a74884ce4dcb1d1e114a0839aeda3707e5ea6490e4c",
           "accepted": 53,
           "dropped": {}
         }
@@ -125,11 +125,11 @@
     },
     "proxy": {
       "policy": "PROXY",
-      "count": 26563,
-      "upstream_accepted": 27322,
+      "count": 26624,
+      "upstream_accepted": 26857,
       "by_type": {
-        "DOMAIN-SUFFIX": 26464,
-        "DOMAIN": 99
+        "DOMAIN-SUFFIX": 26522,
+        "DOMAIN": 102
       },
       "custom": {
         "file": null,
@@ -139,20 +139,20 @@
       "sources": [
         {
           "url": "https://raw.githubusercontent.com/Loyalsoldier/surge-rules/release/proxy.txt",
-          "sha256": "23f7fea0be3923114f31dd2d556f1684ef9b389fc7002b6841fb3745c6394d75",
-          "accepted": 27322,
+          "sha256": "a5339330b1ec5ea4bc5902cec42f65827b19065565cc6dc4d7f60a8e7f5c883d",
+          "accepted": 26857,
           "dropped": {}
         }
       ],
-      "overridden_by_custom": 107
+      "overridden_by_custom": 82
     },
     "direct": {
       "policy": "DIRECT",
-      "count": 108497,
-      "upstream_accepted": 108652,
+      "count": 108284,
+      "upstream_accepted": 108322,
       "by_type": {
-        "DOMAIN-SUFFIX": 108090,
-        "DOMAIN": 407
+        "DOMAIN-SUFFIX": 108278,
+        "DOMAIN": 6
       },
       "custom": {
         "file": null,
@@ -162,8 +162,8 @@
       "sources": [
         {
           "url": "https://raw.githubusercontent.com/Loyalsoldier/surge-rules/release/direct.txt",
-          "sha256": "1899b369b96f72d03994422b5914f46158007a1ec213f3650c948c5721d92b91",
-          "accepted": 108652,
+          "sha256": "f436968a72f58f57e5b1bc08133b67c17497fd19ea0039987fdd870552c68543",
+          "accepted": 108322,
           "dropped": {}
         }
       ],
@@ -171,11 +171,11 @@
     },
     "cncidr": {
       "policy": "DIRECT",
-      "count": 5431,
-      "upstream_accepted": 5431,
+      "count": 5427,
+      "upstream_accepted": 5427,
       "by_type": {
-        "IP-CIDR": 4139,
-        "IP-CIDR6": 1292
+        "IP-CIDR": 4134,
+        "IP-CIDR6": 1293
       },
       "custom": {
         "file": null,
@@ -185,8 +185,8 @@
       "sources": [
         {
           "url": "https://raw.githubusercontent.com/Loyalsoldier/surge-rules/release/cncidr.txt",
-          "sha256": "ad0a82176b44fe1e21a7377e2d905e6d6cbd4a9a84c4806c476afc3b059d2e35",
-          "accepted": 5431,
+          "sha256": "2dbe48eb7c013bc588404f75cfe34c071af429742b3527325b407b5f01306772",
+          "accepted": 5427,
           "dropped": {}
         }
       ],
