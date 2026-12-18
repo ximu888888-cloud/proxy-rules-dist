@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-17T22:46:32Z",
-  "content_hash": "5a96242d91c836e7ec13f3b9c4375d6fca69e2a13c961b471b4f8cec0ff412d6",
+  "generated_at": "2026-12-18T22:46:30Z",
+  "content_hash": "1f05490995ccfa39b52dd9d3ffce7f81550365a119ab09f28d9fa0e64536d653",
   "url_base": "https://cdn.jsdelivr.net/gh/ximu888888-cloud/proxy-rules-dist@main",
   "sets": {
     "custom-priority-proxy": {
@@ -125,10 +125,10 @@
     },
     "proxy": {
       "policy": "PROXY",
-      "count": 26624,
-      "upstream_accepted": 26857,
+      "count": 26625,
+      "upstream_accepted": 26858,
       "by_type": {
-        "DOMAIN-SUFFIX": 26522,
+        "DOMAIN-SUFFIX": 26523,
         "DOMAIN": 102
       },
       "custom": {
@@ -139,8 +139,8 @@
       "sources": [
         {
           "url": "https://raw.githubusercontent.com/Loyalsoldier/surge-rules/release/proxy.txt",
-          "sha256": "a5339330b1ec5ea4bc5902cec42f65827b19065565cc6dc4d7f60a8e7f5c883d",
-          "accepted": 26857,
+          "sha256": "43b016ceb92345ae10cd34f0ef2ea030f075e43ff214bf691956a5d063235da6",
+          "accepted": 26858,
           "dropped": {}
         }
       ],
@@ -148,10 +148,10 @@
     },
     "direct": {
       "policy": "DIRECT",
-      "count": 108284,
-      "upstream_accepted": 108322,
+      "count": 108256,
+      "upstream_accepted": 108294,
       "by_type": {
-        "DOMAIN-SUFFIX": 108278,
+        "DOMAIN-SUFFIX": 108250,
         "DOMAIN": 6
       },
       "custom": {
@@ -162,8 +162,8 @@
       "sources": [
         {
           "url": "https://raw.githubusercontent.com/Loyalsoldier/surge-rules/release/direct.txt",
-          "sha256": "f436968a72f58f57e5b1bc08133b67c17497fd19ea0039987fdd870552c68543",
-          "accepted": 108322,
+          "sha256": "463acba27cb63baa7af426641d3a8e584ee932611a4ee6d6b2af3eb7ca505fbb",
+          "accepted": 108294,
           "dropped": {}
         }
       ],

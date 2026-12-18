@@ -1,5 +1,5 @@
 # 自建规则集：ai（策略 PROXY）
-# 条数：333  生成时间：2026-12-17T22:46:32Z
+# 条数：333  生成时间：2026-12-18T22:46:30Z
 # 来源：custom/ai.list, https://raw.githubusercontent.com/VPSDance/ai-proxy-rules/main/rules/shadowrocket/global.list
 
 DOMAIN-SUFFIX,abtestvm-sg.bytedance.com
