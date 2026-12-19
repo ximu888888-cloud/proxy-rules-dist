@@ -1,5 +1,5 @@
 # 自建规则 —— OpenClash 片段，由 scripts/build.py 生成
-# 生成时间：2026-12-18T22:46:30Z
+# 生成时间：2026-12-19T22:44:24Z
 # 用法：把 rule-providers 合并进配置；rules 放在订阅自带规则之前。
 # 策略组名称在 sources.json 的 policies.openclash 里改成你 OpenClash 里实际的组名。
 # 末尾的 GEOIP / MATCH 以注释给出，订阅配置里已有时不要重复。

@@ -1,5 +1,5 @@
 # 自建规则集：custom-proxy（策略 PROXY）
-# 条数：25  生成时间：2026-12-18T22:46:30Z
+# 条数：25  生成时间：2026-12-19T22:44:24Z
 # 来源：custom/proxy.list
 
 DOMAIN-SUFFIX,apple-relay.akamaized.net
