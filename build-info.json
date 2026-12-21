@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-20T22:56:33Z",
-  "content_hash": "5b68cc7012a026aa79c3fe5c56a0082158510152fee93eacf04096c5cc72ae46",
+  "generated_at": "2026-12-21T22:52:09Z",
+  "content_hash": "2438e047c0d018975074a5779508631f9d21a6d6083a61ab60a2b1e5ef03a3d6",
   "url_base": "https://cdn.jsdelivr.net/gh/ximu888888-cloud/proxy-rules-dist@main",
   "sets": {
     "custom-priority-proxy": {
@@ -66,11 +66,11 @@
     },
     "ai": {
       "policy": "PROXY",
-      "count": 333,
-      "upstream_accepted": 337,
+      "count": 377,
+      "upstream_accepted": 383,
       "by_type": {
-        "DOMAIN-SUFFIX": 262,
-        "DOMAIN": 60,
+        "DOMAIN-SUFFIX": 280,
+        "DOMAIN": 86,
         "DOMAIN-KEYWORD": 5,
         "IP-CIDR": 4,
         "IP-CIDR6": 2
@@ -83,15 +83,15 @@
       "sources": [
         {
           "url": "https://raw.githubusercontent.com/VPSDance/ai-proxy-rules/main/rules/shadowrocket/global.list",
-          "sha256": "4543a83c76ded1cb4366752600fff22d357d46f4df7da80bfe520472fef0996a",
-          "accepted": 337,
+          "sha256": "10bda111f4a9d1634d7b7d7014c52f8c4a06f9e2cfb6f8a5690a0eea8d81b1dc",
+          "accepted": 383,
           "dropped": {
             "type:PROCESS-NAME": 23,
-            "type:IP-ASN": 3
+            "type:IP-ASN": 2
           }
         }
       ],
-      "overridden_by_custom": 2
+      "overridden_by_custom": 3
     },
     "apple": {
       "policy": "DIRECT",
@@ -125,10 +125,10 @@
     },
     "proxy": {
       "policy": "PROXY",
-      "count": 26668,
-      "upstream_accepted": 26901,
+      "count": 26669,
+      "upstream_accepted": 26902,
       "by_type": {
-        "DOMAIN-SUFFIX": 26566,
+        "DOMAIN-SUFFIX": 26567,
         "DOMAIN": 102
       },
       "custom": {
@@ -139,8 +139,8 @@
       "sources": [
         {
           "url": "https://raw.githubusercontent.com/Loyalsoldier/surge-rules/release/proxy.txt",
-          "sha256": "cdfe9b86844853c3d7c20bf16dfd45d137f30cb9bbdab586a6bfb34a848cc78f",
-          "accepted": 26901,
+          "sha256": "4a38e8eff4567194397e500960adb942ee3c0b3276e07b73f10cdcfe059fe4e8",
+          "accepted": 26902,
           "dropped": {}
         }
       ],
