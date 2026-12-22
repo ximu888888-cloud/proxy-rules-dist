@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-21T22:52:09Z",
-  "content_hash": "2438e047c0d018975074a5779508631f9d21a6d6083a61ab60a2b1e5ef03a3d6",
+  "generated_at": "2026-12-22T22:49:56Z",
+  "content_hash": "8355dcb6360e7bc5bfafee86a7788101c0c6b2765cf1fcdf7aa211d5a3b2c8fd",
   "url_base": "https://cdn.jsdelivr.net/gh/ximu888888-cloud/proxy-rules-dist@main",
   "sets": {
     "custom-priority-proxy": {
@@ -66,11 +66,11 @@
     },
     "ai": {
       "policy": "PROXY",
-      "count": 377,
-      "upstream_accepted": 383,
+      "count": 485,
+      "upstream_accepted": 492,
       "by_type": {
-        "DOMAIN-SUFFIX": 280,
-        "DOMAIN": 86,
+        "DOMAIN-SUFFIX": 345,
+        "DOMAIN": 129,
         "DOMAIN-KEYWORD": 5,
         "IP-CIDR": 4,
         "IP-CIDR6": 2
@@ -83,15 +83,15 @@
       "sources": [
         {
           "url": "https://raw.githubusercontent.com/VPSDance/ai-proxy-rules/main/rules/shadowrocket/global.list",
-          "sha256": "10bda111f4a9d1634d7b7d7014c52f8c4a06f9e2cfb6f8a5690a0eea8d81b1dc",
-          "accepted": 383,
+          "sha256": "43c47e3aa40613f4c41bb17a58e2a61d3abc16b6b3775ce674f67dc2a0dcf7aa",
+          "accepted": 492,
           "dropped": {
             "type:PROCESS-NAME": 23,
             "type:IP-ASN": 2
           }
         }
       ],
-      "overridden_by_custom": 3
+      "overridden_by_custom": 7
     },
     "apple": {
       "policy": "DIRECT",
@@ -148,10 +148,10 @@
     },
     "direct": {
       "policy": "DIRECT",
-      "count": 108164,
-      "upstream_accepted": 108202,
+      "count": 108118,
+      "upstream_accepted": 108156,
       "by_type": {
-        "DOMAIN-SUFFIX": 108158,
+        "DOMAIN-SUFFIX": 108112,
         "DOMAIN": 6
       },
       "custom": {
@@ -162,8 +162,8 @@
       "sources": [
         {
           "url": "https://raw.githubusercontent.com/Loyalsoldier/surge-rules/release/direct.txt",
-          "sha256": "15c8debe09cbb01a3a8e963f24f1660a15707be084e6e76bc17206c4ecd2e4cc",
-          "accepted": 108202,
+          "sha256": "ec59d9cebce4a6df6eccc74d3d8ea976245e45d5c6bcc98c43ff0b74f9996102",
+          "accepted": 108156,
           "dropped": {}
         }
       ],

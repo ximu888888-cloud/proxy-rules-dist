@@ -1,5 +1,5 @@
 # 自建规则集：custom-priority-proxy（策略 PROXY）
-# 条数：1  生成时间：2026-12-21T22:52:09Z
+# 条数：1  生成时间：2026-12-22T22:49:56Z
 # 来源：(auto) more specific custom rules
 
 DOMAIN-SUFFIX,copilot.microsoft.com
