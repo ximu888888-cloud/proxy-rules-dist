@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-22T22:49:56Z",
-  "content_hash": "8355dcb6360e7bc5bfafee86a7788101c0c6b2765cf1fcdf7aa211d5a3b2c8fd",
+  "generated_at": "2026-12-24T22:55:15Z",
+  "content_hash": "c834b40784de4d1f730802d41bb97d8ab056e3496fe5269ccf92ca9b4400eebb",
   "url_base": "https://cdn.jsdelivr.net/gh/ximu888888-cloud/proxy-rules-dist@main",
   "sets": {
     "custom-priority-proxy": {
@@ -125,10 +125,10 @@
     },
     "proxy": {
       "policy": "PROXY",
-      "count": 26669,
-      "upstream_accepted": 26902,
+      "count": 26674,
+      "upstream_accepted": 26907,
       "by_type": {
-        "DOMAIN-SUFFIX": 26567,
+        "DOMAIN-SUFFIX": 26572,
         "DOMAIN": 102
       },
       "custom": {
@@ -139,8 +139,8 @@
       "sources": [
         {
           "url": "https://raw.githubusercontent.com/Loyalsoldier/surge-rules/release/proxy.txt",
-          "sha256": "4a38e8eff4567194397e500960adb942ee3c0b3276e07b73f10cdcfe059fe4e8",
-          "accepted": 26902,
+          "sha256": "22d1d6473ff64725d64a4ba00fd650c1c208dff361130103c430aa91067356ae",
+          "accepted": 26907,
           "dropped": {}
         }
       ],
@@ -148,10 +148,10 @@
     },
     "direct": {
       "policy": "DIRECT",
-      "count": 108118,
-      "upstream_accepted": 108156,
+      "count": 108056,
+      "upstream_accepted": 108094,
       "by_type": {
-        "DOMAIN-SUFFIX": 108112,
+        "DOMAIN-SUFFIX": 108050,
         "DOMAIN": 6
       },
       "custom": {
@@ -162,8 +162,8 @@
       "sources": [
         {
           "url": "https://raw.githubusercontent.com/Loyalsoldier/surge-rules/release/direct.txt",
-          "sha256": "ec59d9cebce4a6df6eccc74d3d8ea976245e45d5c6bcc98c43ff0b74f9996102",
-          "accepted": 108156,
+          "sha256": "a05b1ebf76207dfa44e404c254609fffcca59ca2c1f274739c32230b774f5c2c",
+          "accepted": 108094,
           "dropped": {}
         }
       ],
@@ -171,10 +171,10 @@
     },
     "cncidr": {
       "policy": "DIRECT",
-      "count": 5427,
-      "upstream_accepted": 5427,
+      "count": 5404,
+      "upstream_accepted": 5404,
       "by_type": {
-        "IP-CIDR": 4134,
+        "IP-CIDR": 4111,
         "IP-CIDR6": 1293
       },
       "custom": {
@@ -185,8 +185,8 @@
       "sources": [
         {
           "url": "https://raw.githubusercontent.com/Loyalsoldier/surge-rules/release/cncidr.txt",
-          "sha256": "2dbe48eb7c013bc588404f75cfe34c071af429742b3527325b407b5f01306772",
-          "accepted": 5427,
+          "sha256": "8c272e3b98f142ef246d854aa08a2e8746ababb08b291cce5cee601ba0335511",
+          "accepted": 5404,
           "dropped": {}
         }
       ],
