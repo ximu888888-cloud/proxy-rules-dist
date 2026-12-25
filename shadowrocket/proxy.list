@@ -1,5 +1,5 @@
 # 自建规则集：proxy（策略 PROXY）
-# 条数：26674  生成时间：2026-12-24T22:55:15Z
+# 条数：26675  生成时间：2026-12-25T22:49:44Z
 # 来源：https://raw.githubusercontent.com/Loyalsoldier/surge-rules/release/proxy.txt
 
 DOMAIN-SUFFIX,000webhost.com
@@ -24640,6 +24640,7 @@ DOMAIN-SUFFIX,welcomix.com
 DOMAIN-SUFFIX,weldberies.ru
 DOMAIN-SUFFIX,weldberres.ru
 DOMAIN-SUFFIX,weldberric.ru
+DOMAIN-SUFFIX,welib.gl
 DOMAIN-SUFFIX,wellberes.ru
 DOMAIN-SUFFIX,wellberies.ru
 DOMAIN-SUFFIX,wellfuckedwife.com
