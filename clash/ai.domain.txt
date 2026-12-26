@@ -7,8 +7,6 @@
 +.ai.google.dev
 +.ai.meta.com
 +.ai.studio
-+.aicode.googleapis.com
-+.aida.googleapis.com
 +.aidemos.meta.com
 +.aihubmix.com
 +.aisandbox-pa.googleapis.com
@@ -133,7 +131,6 @@
 +.flowmusic.app
 +.g.ai
 +.gamma.app
-+.geller-pa.googleapis.com
 +.gemini.google
 +.gemini.google.com
 +.gemini.gstatic.com
@@ -180,7 +177,6 @@
 +.krea.ai
 +.labs.google
 +.labs.google.com
-+.labstailwind.pa.googleapis.com
 +.langchain.com
 +.lcicat.org
 +.lcicollections.org
@@ -261,7 +257,6 @@
 +.poe.com
 +.poecdn.net
 +.pplx.ai
-+.proactivebackend-pa.googleapis.com
 +.producer.ai
 +.q.eu-central-1.amazonaws.com
 +.q.us-east-1.amazonaws.com
@@ -277,7 +272,6 @@
 +.replit.com
 +.replit.dev
 +.riffusion.com
-+.robinfrontend-pa.googleapis.com
 +.runway.com
 +.runwayml.com
 +.seaart.ai
@@ -348,6 +342,8 @@ ai-gateway.vercel.sh
 ai.developer.meta.com
 aicode.clients.google.com
 aicode.clients6.google.com
+aicode.googleapis.com
+aida.googleapis.com
 aigc.s3.amazonaws.com
 aisandbox-pa-webchannel.clients6.google.com
 alkalicore-pa.clients.google.com
@@ -414,6 +410,7 @@ frontend-apps-multi-region.workos.com
 frontier-sg.capcut.com
 gateway.bingviz.microsoft.net
 gateway.bingviz.microsoftapp.net
+geller-pa.googleapis.com
 geminiweb-pa.clients.google.com
 geminiweb-pa.clients6.google.com
 idetoolkits-hostedfiles.amazonaws.com
@@ -423,6 +420,7 @@ images.workoscdn.com
 img-1336283408.cos.accelerate.myqcloud.com
 js.stripe.com
 kieai.redpandaai.co
+labstailwind.pa.googleapis.com
 llama.developer.meta.com
 northamerica-northeast1-texttospeech.googleapis.com
 notebooklm-pa.googleapis.com
@@ -442,6 +440,7 @@ p16-seeyou-sg.ibyteimg.com
 p19-dreamina-sign-sg.ibyteimg.com
 ppl-ai-file-upload.s3.amazonaws.com
 pplx-res.cloudinary.com
+proactivebackend-pa.googleapis.com
 production-copilot-host-austriaeast.webpubsub.azure.com
 production-copilot-host-centralus-02.webpubsub.azure.com
 production-copilot-host-centralus.webpubsub.azure.com
@@ -452,6 +451,7 @@ production-copilot-host.webpubsub.azure.com
 production-openaicom-storage.azureedge.net
 prompt-to-audio.lovable.app
 q-developer-integration.us-east-1.api.aws
+robinfrontend-pa.googleapis.com
 rum.browser-intake-datadoghq.com
 runway-static-assets.s3.amazonaws.com
 servd-anthropic-website.b-cdn.net
