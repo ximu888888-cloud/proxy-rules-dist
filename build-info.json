@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-26T22:45:51Z",
-  "content_hash": "d66c448f60df0f75127f3806a1418e9b6e8c9dd471d1fcd38c7b1522f516c6b2",
+  "generated_at": "2026-12-28T22:54:26Z",
+  "content_hash": "78a9d345fbfd77c168601edcff09b2d5fece769adf5e80f8d0e02551197f7874",
   "url_base": "https://cdn.jsdelivr.net/gh/ximu888888-cloud/proxy-rules-dist@main",
   "sets": {
     "custom-priority-proxy": {
@@ -66,11 +66,11 @@
     },
     "ai": {
       "policy": "PROXY",
-      "count": 488,
-      "upstream_accepted": 496,
+      "count": 490,
+      "upstream_accepted": 498,
       "by_type": {
-        "DOMAIN-SUFFIX": 340,
-        "DOMAIN": 137,
+        "DOMAIN-SUFFIX": 341,
+        "DOMAIN": 138,
         "DOMAIN-KEYWORD": 5,
         "IP-CIDR": 4,
         "IP-CIDR6": 2
@@ -83,8 +83,8 @@
       "sources": [
         {
           "url": "https://raw.githubusercontent.com/VPSDance/ai-proxy-rules/main/rules/shadowrocket/global.list",
-          "sha256": "1e433ec7aafe3f9bd91cc626c8b56921aaeac4fb59c50b4cfdfaab83ffd9ede3",
-          "accepted": 496,
+          "sha256": "ba3df15fa8461b36c213a858d9c62620814fdef64466b98ad4da11883e22d8b1",
+          "accepted": 498,
           "dropped": {
             "type:PROCESS-NAME": 23,
             "type:IP-ASN": 2

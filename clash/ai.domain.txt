@@ -294,6 +294,7 @@
 +.stableaudio.com
 +.starling.zijieapi.com
 +.statsigapi.net
++.stitch.google.com
 +.stitch.withgoogle.com
 +.suno.ai
 +.suno.com
@@ -461,6 +462,7 @@ sf16-web-tos-buz.capcutstatic.com
 speech.azure.us
 static-oiioii-sg.hogiai.cn
 static.aiquickdraw.com
+stitch.googleapis.com
 storage.googleapis.com
 sydney.bing.com
 tempfile.aiquickdraw.com
