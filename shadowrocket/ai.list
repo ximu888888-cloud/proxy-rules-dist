@@ -1,5 +1,5 @@
 # 自建规则集：ai（策略 PROXY）
-# 条数：490  生成时间：2026-12-28T22:54:26Z
+# 条数：494  生成时间：2026-12-29T22:48:48Z
 # 来源：custom/ai.list, https://raw.githubusercontent.com/VPSDance/ai-proxy-rules/main/rules/shadowrocket/global.list
 
 DOMAIN-SUFFIX,302.ai
@@ -143,6 +143,7 @@ DOMAIN-SUFFIX,generativeai.google
 DOMAIN-SUFFIX,generativelanguage.googleapis.com
 DOMAIN-SUFFIX,genspark.ai
 DOMAIN-SUFFIX,githubcopilot.com
+DOMAIN-SUFFIX,google.ai
 DOMAIN-SUFFIX,grammarly.com
 DOMAIN-SUFFIX,grazie.ai
 DOMAIN-SUFFIX,grazie.aws.intellij.net
@@ -360,6 +361,7 @@ DOMAIN,alkalimakersuiteapplets.pa.clients6.google.com
 DOMAIN,anthropic-com.ghost.io
 DOMAIN,anthropic.auth0.com
 DOMAIN,anthropic.com.cdn.cloudflare.net
+DOMAIN,antigravity-cli-auto-updater-974169037036.us-central1.run.app
 DOMAIN,antigravity-pa.googleapis.com
 DOMAIN,antigravity.googleapis.com
 DOMAIN,antigravity.static.usercontent.goog
@@ -423,9 +425,11 @@ DOMAIN,idetoolkits.amazonwebservices.com
 DOMAIN,images.higgs.ai
 DOMAIN,images.workoscdn.com
 DOMAIN,img-1336283408.cos.accelerate.myqcloud.com
+DOMAIN,jetski-webchannel.googleapis.com
 DOMAIN,js.stripe.com
 DOMAIN,kieai.redpandaai.co
 DOMAIN,labstailwind.pa.googleapis.com
+DOMAIN,lh3.googleusercontent.com
 DOMAIN,llama.developer.meta.com
 DOMAIN,northamerica-northeast1-texttospeech.googleapis.com
 DOMAIN,notebooklm-pa.googleapis.com
