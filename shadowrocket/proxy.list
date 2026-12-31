@@ -1,5 +1,5 @@
 # 自建规则集：proxy（策略 PROXY）
-# 条数：26740  生成时间：2026-12-30T23:48:21Z
+# 条数：26741  生成时间：2026-12-31T22:49:46Z
 # 来源：https://raw.githubusercontent.com/Loyalsoldier/surge-rules/release/proxy.txt
 
 DOMAIN-SUFFIX,000webhost.com
@@ -22918,6 +22918,7 @@ DOMAIN-SUFFIX,tsumino.com
 DOMAIN-SUFFIX,tsundora.com
 DOMAIN-SUFFIX,tsuradou.noonvob.com
 DOMAIN-SUFFIX,tsyum.com
+DOMAIN-SUFFIX,tt.ru
 DOMAIN-SUFFIX,tt1069.com
 DOMAIN-SUFFIX,ttcdn-us.com
 DOMAIN-SUFFIX,ttl.com.tw

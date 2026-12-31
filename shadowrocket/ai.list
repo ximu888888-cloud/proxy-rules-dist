@@ -1,5 +1,5 @@
 # 自建规则集：ai（策略 PROXY）
-# 条数：525  生成时间：2026-12-30T23:48:21Z
+# 条数：524  生成时间：2026-12-31T22:49:46Z
 # 来源：custom/ai.list, https://raw.githubusercontent.com/VPSDance/ai-proxy-rules/main/rules/shadowrocket/global.list
 
 DOMAIN-SUFFIX,302.ai
@@ -200,7 +200,6 @@ DOMAIN-SUFFIX,langchain.com
 DOMAIN-SUFFIX,lcicat.org
 DOMAIN-SUFFIX,lcicollections.org
 DOMAIN-SUFFIX,leonardo.ai
-DOMAIN-SUFFIX,lf3-static.bytednsdoc.com
 DOMAIN-SUFFIX,llama.com
 DOMAIN-SUFFIX,llamameta.net
 DOMAIN-SUFFIX,lmarena.ai
@@ -316,7 +315,6 @@ DOMAIN-SUFFIX,spicywriter.com
 DOMAIN-SUFFIX,sso.amazonaws.com
 DOMAIN-SUFFIX,stability.ai
 DOMAIN-SUFFIX,stableaudio.com
-DOMAIN-SUFFIX,starling.zijieapi.com
 DOMAIN-SUFFIX,statsigapi.net
 DOMAIN-SUFFIX,stitch.google.com
 DOMAIN-SUFFIX,stitch.withgoogle.com
@@ -337,6 +335,7 @@ DOMAIN-SUFFIX,topview.ai
 DOMAIN-SUFFIX,topviewai.app
 DOMAIN-SUFFIX,trae-api-sg.mchost.guru
 DOMAIN-SUFFIX,trae.ai
+DOMAIN-SUFFIX,traecdn.ai
 DOMAIN-SUFFIX,treblo.com
 DOMAIN-SUFFIX,tripo3d.ai
 DOMAIN-SUFFIX,tron-sg.bytelemon.com
